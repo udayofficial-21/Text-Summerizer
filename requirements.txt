@@ -1,0 +1,7 @@
+flask
+transformers
+torch
+scikit-learn
+fuzzywuzzy
+python-Levenshtein
+sentencepiece
